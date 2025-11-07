@@ -54,7 +54,7 @@ dx-pricing-strategy/
 
 ## 📅 Last Updated
 
-November 2024
+November 2025
 
 ## 📄 License
 
